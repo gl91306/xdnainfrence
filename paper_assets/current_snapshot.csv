@@ -1,0 +1,5 @@
+mode,prompt_class,prefill_tps,decode_tps,total_s,tokens_generated
+cpu,short,10.4,4.5,5.7,24
+hybrid-fallback,short,5.3,5.83,4.9,24
+cpu,long,85.2,11.46,2.4,24
+hybrid-fallback,long,89.6,8.94,3.0,24
